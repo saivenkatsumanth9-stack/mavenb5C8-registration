@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>REGISTRATION EVENT</title>
+</head>
+<body bgcolor='wheat'>
+
+		<h2>REGISTRATION FOR AN EVENT </h2>
+           
+
+<form action="./register" method="get" >
+<table>
+<tr><td>NAME</td><td><input type="text" name="name" id="name"></td></tr>
+<tr><td>MOBILE</td><td><input type="text" name="phone" id="phone"></td></tr>
+<tr><td>EMAIL ID</td><td><input type="text" name="email" id="email"></td></tr>
+<tr>
+<td>ATTENDEES</td><td>
+<select name='attendeesno' id='attendeesno'>
+<option value='1'>ONE PERSON</option>
+<option value='2'>TWO PERSON</option>
+<option value='3'>THREE PERSON</option>
+<option value='4'>FOUR PERSON</option>
+</select>
+</td></tr>
+
+<tr>
+<td>pc required</td><td>
+<input type="radio"  name="pc" value="no">NO
+<input type="radio"  name="pc" value="yes">YES
+</td></tr>
+
+<tr>
+<td>food required</td><td>
+<input type="radio"  name="food" value="veg">VEG
+<input type="radio"  name="food" value="non-veg">NON-VEG
+</td></tr>
+
+
+<tr><td><input type="submit" value="register"></td></tr>
+</table>
+</form>
+
+</body>
+</html>
